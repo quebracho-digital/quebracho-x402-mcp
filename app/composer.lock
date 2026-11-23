@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "022b0f1b6d357c9793e23921b06575e2",
+    "content-hash": "13bbec9d453c683524ffe7adfe3207de",
     "packages": [
         {
             "name": "doctrine/deprecations",
@@ -1679,16 +1679,16 @@
         },
         {
             "name": "quebracho/x402",
-            "version": "v0.5.1",
+            "version": "v0.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/quebracho-digital/x402.git",
-                "reference": "592f1e6473e63180f65753e196935a81b4708f8e"
+                "reference": "cc8843cb3335d63b17496dffe55323fcc8a00e41"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/quebracho-digital/x402/zipball/592f1e6473e63180f65753e196935a81b4708f8e",
-                "reference": "592f1e6473e63180f65753e196935a81b4708f8e",
+                "url": "https://api.github.com/repos/quebracho-digital/x402/zipball/cc8843cb3335d63b17496dffe55323fcc8a00e41",
+                "reference": "cc8843cb3335d63b17496dffe55323fcc8a00e41",
                 "shasum": ""
             },
             "require": {
@@ -1734,10 +1734,10 @@
             "description": "x402 payments for PHP: EIP-712/EIP-3009 signing, PSR-15 middleware and PSR-18 paying client.",
             "support": {
                 "issues": "https://github.com/quebracho-digital/x402/issues",
-                "source": "https://github.com/quebracho-digital/x402/tree/v0.5.1"
+                "source": "https://github.com/quebracho-digital/x402/tree/v0.6.0"
             },
-            "time": "2026-11-15T17:52:57+00:00",
-            "published-time": "2026-11-15T17:53:07+00:00"
+            "time": "2026-11-23T16:59:45+00:00",
+            "published-time": "2026-11-23T16:59:53+00:00"
         },
         {
             "name": "symfony/ai-agent",
