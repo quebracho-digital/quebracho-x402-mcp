@@ -1,5 +1,14 @@
 # quebracho/x402
 
+[![PHP 8.4+](https://img.shields.io/badge/PHP-8.4%2B-777BB4?logo=php&logoColor=white)](https://www.php.net/)
+[![Symfony 8.1](https://img.shields.io/badge/Symfony-8.1-000000?logo=symfony&logoColor=white)](https://symfony.com/)
+[![Symfony AI 0.15](https://img.shields.io/badge/Symfony%20AI-0.15-000000?logo=symfony&logoColor=white)](https://symfony.com/)
+[![MCP SDK 0.9](https://img.shields.io/badge/MCP%20SDK-0.9-191919)](https://modelcontextprotocol.io/)
+[![x402](https://img.shields.io/badge/payments-x402-2F6FEB)](https://www.x402.org/)
+[![CI: tests](https://img.shields.io/github/actions/workflow/status/quebracho-digital/quebracho-x402-mcp/ci.yml?branch=main&label=tests)](https://github.com/quebracho-digital/quebracho-x402-mcp/actions/workflows/ci.yml)
+![Status: hackathon submission](https://img.shields.io/badge/status-hackathon%20submission-8A63D2)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 x402 payments for PHP: a framework-free library (PSR-7/14/15/18, MIT) that
 lets any PHP service sell, or any PHP agent buy, over
 [x402](https://www.x402.org/): HTTP 402 plus a signed USDC authorization. No
